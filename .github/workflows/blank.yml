@@ -1,0 +1,24 @@
+name: My First CI Experiment
+
+on:
+  workflow_dispatch:
+
+jobs:
+  learning-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Identify operating system
+        run: cat /etc/os-release
+
+      - name: Check CPU
+        run: lscpu
+
+      - name: Check RAM
+        run: free -h
+
+      - name: Check storage
+        run: df -h
+
+      - name: Execute a task
+        run: echo "My first CI job is successful"
