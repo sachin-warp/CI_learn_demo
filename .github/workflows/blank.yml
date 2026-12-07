@@ -5,7 +5,7 @@ on:
 
 jobs:
   learning-job:
-    runs-on: ubuntu-latest
+    runs-on: warp-ubuntu-2604-x64-4x
 
     steps:
       - name: Identify operating system
